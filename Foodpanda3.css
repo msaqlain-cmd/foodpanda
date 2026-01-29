@@ -1,0 +1,1411 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+.logo img {
+    width: 188px;
+    position: absolute;
+    top: -34px;
+    left: 68px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    position: relative;
+    top: 28px;
+    right: 45px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.navbar ul li {
+    list-style: none;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.list li a {
+    text-decoration: none;
+    color: black;
+}
+
+
+
+.list>li::before {
+    content: "";
+    position: absolute;
+    top: -26px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: #FF2B85;
+    transition: 0.3s;
+}
+
+.list>li:hover::before {
+    width: 100%;
+}
+
+.location-list {
+    height: 373px;
+    width: 140px;
+    position: absolute;
+    right: 65px;
+    top: 28px;
+    background-color: #ffffff;
+    font-size: 12px;
+    display: none;
+
+
+}
+
+.location-wrapper:hover .location-list {
+    display: block;
+}
+
+.location-list2 {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.location-list2 li {
+    font-size: 14px;
+    position: relative;
+    right: 9px;
+    color: #FF2B85;
+    line-height: 0.2;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.location-list2 :hover {
+    color: black;
+}
+
+
+.location-list2 li::after {
+    content: "";
+    position: absolute;
+    left: -30px;
+    right: 6px;
+    bottom: -15px;
+    height: 1px;
+    background-color: rgb(0, 0, 0);
+}
+
+
+.navbar button {
+    font-weight: 600;
+    background-color: #FF2B85;
+    height: 42px;
+    width: 145px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    position: relative;
+    top: -15px;
+    cursor: pointer;
+}
+
+.navbar button:hover {
+    background-color: #aa3063;
+    transition: 0.4s;
+}
+
+.navbar span {
+    font-size: 30px;
+    position: relative;
+    top: -10px;
+    right: 13px;
+}
+
+
+.hero-section {
+    margin-bottom: 140px;
+}
+
+
+
+.hero-section h1 {
+    font-size: 69px;
+    position: relative;
+    left: 80px;
+    top: 100px;
+    color: #2D3A4B;
+}
+
+
+.hero-section1 {
+    float: right;
+    margin-right: 81px;
+    margin-top: 125px;
+    background-color: #f2f2f2;
+    padding: 170px 80px;
+}
+
+
+
+.hero-section img {
+    height: 445px;
+    width: 595px;
+    margin-top: 125px;
+    margin-left: 85px;
+}
+
+
+
+
+.hero-section1 h4 span {
+    display: block;
+    font-size: 29px;
+    font-weight: 780;
+    line-height: 1;
+    color: #2D3A4B;
+    position: relative;
+    right: 20px;
+    top: -66px;
+    cursor: pointer;
+}
+
+.hero-section1 h4 span:hover {
+    color: rgb(255, 0, 98);
+}
+
+
+.hero-section2 {
+    display: flex;
+}
+
+
+.hero-section2 h3 {
+    color: rgb(255, 0, 98);
+    font-size: 16px;
+    position: relative;
+    top: -102px;
+    right: 20px;
+}
+
+
+.hero-section2 p {
+    font-size: 14px;
+    margin-left: -8px;
+    color: #777777;
+    position: relative;
+    top: -102px;
+}
+
+
+.main {
+    margin-bottom: 40px;
+}
+
+.content-boxes {
+    display: flex;
+    gap: 6px;
+    margin-left: 428px;
+    position: relative;
+    top: -24px;
+}
+
+
+.box1 {
+    border: 2px solid black;
+    height: 39px;
+    width: 57px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 7px 0px;
+    cursor: pointer;
+    color: #ffffff;
+    background-color: black;
+
+}
+
+
+.box2 {
+    border: 2px solid black;
+    height: 39px;
+    width: 106px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 7px 0px;
+    cursor: pointer;
+}
+
+
+
+.box3 {
+    border: 2px solid black;
+    height: 39px;
+    width: 128px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 7px 0px;
+    cursor: pointer;
+}
+
+
+.box4 {
+    border: 2px solid black;
+    height: 39px;
+    width: 108px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 7px 0px;
+    cursor: pointer;
+}
+
+
+.box5 {
+    border: 2px solid black;
+    height: 39px;
+    width: 143px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 7px 0px;
+    cursor: pointer;
+}
+
+
+.box6 {
+    border: 2px solid black;
+    height: 39px;
+    width: 135px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 7px 0px;
+    cursor: pointer;
+}
+
+.box7 {
+    border: 2px solid #FF2B85;
+    height: 39px;
+    width: 127px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 7px 0px;
+    cursor: pointer;
+    color: #FF2B85;
+}
+
+
+
+.box1:hover {
+    background-color: #ffffff;
+    color: black;
+    transition: 0.2s;
+}
+
+
+.box2:hover {
+    background-color: black;
+    color: #ffffff;
+    transition: 0.2s;
+}
+
+
+.box3:hover {
+    background-color: black;
+    color: #ffffff;
+    transition: 0.2s;
+}
+
+
+.box4:hover {
+    background-color: black;
+    color: #ffffff;
+    transition: 0.2s;
+}
+
+
+.box5:hover {
+    background-color: black;
+    color: #ffffff;
+    transition: 0.2s;
+}
+
+
+.box6:hover {
+    background-color: black;
+    color: #ffffff;
+    transition: 0.2s;
+}
+
+
+
+.box7:hover {
+    background-color: #FDF2F7;
+    transition: 0.2s;
+}
+
+
+.main h1 {
+    font-size: 29px;
+    margin-left: 76px;
+    position: relative;
+    top: 10px;
+    color: #2D3A4B;
+}
+
+
+
+.card2 {
+    position: relative;
+    right: 46px;
+}
+
+
+
+.card3 {
+    position: relative;
+    right: 92px;
+}
+
+
+.card5 {
+    position: relative;
+    right: 48px;
+}
+
+
+.card6 {
+    position: relative;
+    right: 94px;
+}
+
+
+
+.card8 {
+    position: relative;
+    right: 48px;
+}
+
+
+.card9 {
+    position: relative;
+    right: 94px;
+}
+
+
+.card11 {
+    position: relative;
+    right: 48px;
+}
+
+
+.card12 {
+    position: relative;
+    right: 94px;
+}
+
+
+
+
+.card1 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    right: 38px;
+}
+
+.card1 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card1 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card1 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card1 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span2 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+
+
+
+.card2 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    right: 80px;
+}
+
+.card2 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card2 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card2 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card2 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span3 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+.card3 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    right: 122px;
+}
+
+.card3 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card3 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card3 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card3 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span4 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;cursor: pointer;
+}
+
+
+
+
+
+.card4 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    left: 43px;
+}
+
+.card4 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card4 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card4 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card4 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span5 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+
+
+.card5 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    left: 2px;
+}
+
+.card5 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card5 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card5 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card5 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span6 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+
+
+.card6 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    right: 40px;
+}
+
+.card6 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card6 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card6 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card6 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span7 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+.card7 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    left: 45px;
+}
+
+.card7 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card7 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card7 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card7 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span8 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+.card8 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    left: 5px;
+}
+
+.card8 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card8 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card8 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card8 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span9 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+
+.card9 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    right: 37px;
+}
+
+.card9 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card9 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card9 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card9 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span10 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+
+
+.card10 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    left: 46px;
+}
+
+.card10 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card10 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card10 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card10 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span11 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+
+
+.card11 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    left: 7px;
+}
+
+.card11 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card11 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card11 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card11 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span12 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+
+.card12 {
+    position: relative;
+    width: 376px;
+    height: 520px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px auto;
+    position: relative;
+    top: -20px;
+    right: 36px;
+}
+
+.card12 img {
+    height: 212px;
+    width: 376px;
+    margin-left: 0;
+    margin-top: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+
+.card12 p {
+    color: #FF2B85;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+    position: relative;
+    left: 16px;
+    top: 22px;
+    cursor: pointer;
+}
+
+.card12 h1 {
+    margin-top: 0;
+    margin-left: 1px;
+    position: relative;
+    top: 40px;
+}
+
+.card12 h1 span {
+    display: block;
+    color: black;
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.span13 {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 135px;
+    color: #6E6E6E;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+
+.video-cards1 {
+    display: flex;
+    position: relative;
+    left: 78px;
+    top: 5px;
+}
+
+
+.video-cards2 {
+    display: flex;
+    position: relative;
+    top: -5px;
+}
+
+
+.video-cards3 {
+    display: flex;
+    position: relative;
+    top: -17px;
+}
+
+
+.video-cards4 {
+    display: flex;
+    position: relative;
+    top: -29px;
+}
+
+
+.content-2 {
+    position: relative;
+    top: -10px;
+}
+
+
+.content-2 ul {
+    display: flex;
+    gap: 30px;
+    font-weight: 700;
+    font-family: sans-serif;
+    font-size: 18px;
+   justify-content: center;
+   color: rgb(194, 194, 194);
+   cursor: pointer;
+}
+
+
+.content-2 ul li {
+   list-style-type: none;
+}
+
+
+.active {
+     border-radius: 20px;
+     height: 55px;
+     width: 40px;
+     position: relative;
+     top: -19px;
+     text-align: center;
+     padding: 17px 0px;
+     margin-left: -12px;
+      margin-right: -12px;
+      background-color: #dbdbdb;
+      color: black;
+}
+
+
+
+
+.footer {
+    background-color: black;
+    padding: 110px 0px;
+    position: relative;
+    
+}
+
+
+.footer1 h1 {
+    color: white;
+    font-size: 17px;
+    margin-left: 80px;
+    position: relative;
+    top: -44px;
+}
+
+
+.footer1 li {
+    color: white;
+    margin-left: 80px;
+    position: relative;
+    top: -28px;
+    line-height: 1.3;
+    font-size: 15px;
+    list-style: none;
+    cursor: pointer;
+
+}
+
+
+
+
+.logo1 img {
+    margin-top: -80px;
+    margin-left: 68px;
+    width: 190px;
+
+}
+
+
+.logo1 {
+    width: 200px;
+    height: 100px;
+}
+
+
+.footer2 h1 {
+    color: white;
+    text-align: center;
+    font-size: 17px;
+    position: relative;
+    right: 250px;
+    top: -141px;
+}
+
+
+.footer2 li {
+    color: white;
+    text-align: center;
+    position: relative;
+    position: relative;
+    right: 248px;
+    top: -124px;
+    line-height: 1.4;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+
+.footer2 span {
+    color: white;
+    cursor: pointer;
+    position: absolute;
+    left: 79px;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+
+.icons h1 {
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+
+.footer span {
+    color: white;
+    float: right;
+}
+
+
+.icons img {
+    height: 44px;
+    width: 44px;
+    position: relative;
+    top: -10px;
+    position: relative;
+    right: 15px;
+    cursor: pointer;
+}
+
+
+.icons {
+    position: absolute;
+    right: 215px;
+    margin-top: -220px;
+
+}
+
+
+.icons img:hover {
+    filter: brightness(70%);
+}
